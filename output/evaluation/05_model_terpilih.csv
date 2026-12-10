@@ -1,0 +1,2 @@
+Skenario,Algoritma,k,Silhouette Score,Davies-Bouldin Index,Keterangan
+Skenario 5,K-Means,2,0.6114366309084613,0.6548831482239073,Model dengan Silhouette Score tertinggi dan DBI terendah

@@ -1,0 +1,24 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Microsoft Excel temporary / lock files & raw confidential school data
+~$*
+data/raw/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
